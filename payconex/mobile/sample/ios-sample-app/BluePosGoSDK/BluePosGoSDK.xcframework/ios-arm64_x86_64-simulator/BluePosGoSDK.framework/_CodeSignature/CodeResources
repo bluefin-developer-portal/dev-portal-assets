@@ -6,55 +6,47 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		CUQHlkLdoj4tkRRJ89UkbxJKI34=
+		4D2l0+P1UKKgPq1oeGkb5MVJ1Wg=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		7U7DvSwM6h2+Mtx8hUZzZG92OY8=
+		PltRv92xRj3jhOelUnzzFdqz87U=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		z30zYemokZ1ZW4FRvV6rAnElZHg=
+		ybcDHORHdtRs4sP92u3Ow+iVfUM=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		z30zYemokZ1ZW4FRvV6rAnElZHg=
+		ybcDHORHdtRs4sP92u3Ow+iVfUM=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ef867jmWL/8RWNZalW8+cuQI3EI=
+		4Yu8jURLt8+10ljdxd9apzNA4kU=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		z30zYemokZ1ZW4FRvV6rAnElZHg=
-		</data>
-		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		7AlXOXN41NYQZgVzLaXqGCKjwiE=
+		ybcDHORHdtRs4sP92u3Ow+iVfUM=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		7U7DvSwM6h2+Mtx8hUZzZG92OY8=
+		PltRv92xRj3jhOelUnzzFdqz87U=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		jJLjHr6ltv21z6pn9uQWkG7wcA8=
+		ZdxMjmUp8dTINWFUVWWgDLWbJ3A=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		jJLjHr6ltv21z6pn9uQWkG7wcA8=
+		ZdxMjmUp8dTINWFUVWWgDLWbJ3A=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		wOZi0iXC8yyXcumklxfc5sNMOrY=
+		wXWVQ+cMBS5QbIyacpORB+sKxl0=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		jJLjHr6ltv21z6pn9uQWkG7wcA8=
-		</data>
-		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		+5ZgmZr9SCDZrXVjZHjjGODaro8=
+		ZdxMjmUp8dTINWFUVWWgDLWbJ3A=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -63,84 +55,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jr6Ct8uvcPU560VSwPmnmXMbqHAGPq407iFqLqAicpQ=
+			soRKw39uMk6+WzGerDMf/U6j2PXuFz+0Jscw5MadtWc=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jq1g40iWRF1DsQQddkBzlWMImxQqn5bXOh0LvtcWqno=
+			HPkSn1iekhyPvFTv5HbjLAfwxIwBY1xGQwz9wUx1I+E=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jq1g40iWRF1DsQQddkBzlWMImxQqn5bXOh0LvtcWqno=
+			HPkSn1iekhyPvFTv5HbjLAfwxIwBY1xGQwz9wUx1I+E=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5XZp4blj+Z6zDrnuyHS+QKZW+iq/40+S+/xS5SdGzig=
+			zqWvdqTKnnAa4LP4u0gSN6aggZ/U15t35ad9/o2n1DM=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jq1g40iWRF1DsQQddkBzlWMImxQqn5bXOh0LvtcWqno=
-			</data>
-		</dict>
-		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			63Ox2V+DdGgSJtehmAOrxfbHJZBCuuxc1JnIw/EPXMc=
+			HPkSn1iekhyPvFTv5HbjLAfwxIwBY1xGQwz9wUx1I+E=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jr6Ct8uvcPU560VSwPmnmXMbqHAGPq407iFqLqAicpQ=
+			soRKw39uMk6+WzGerDMf/U6j2PXuFz+0Jscw5MadtWc=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			whEeNicjQK2pgJBRNqAijtSODfoSJDeoes6vXs40dI0=
+			1I+LblBtbwwQWUs/Uol5PQzJd55r15Yo3HMCIITxFCA=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			whEeNicjQK2pgJBRNqAijtSODfoSJDeoes6vXs40dI0=
+			1I+LblBtbwwQWUs/Uol5PQzJd55r15Yo3HMCIITxFCA=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LVjY0o5877Wg4uWr29sZVmD6XSpGRhOHVO0bC8+18zU=
+			CPy0FnFObDc3M/AImblTt3usX0yRO7ccgVPtbyyLnFk=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			whEeNicjQK2pgJBRNqAijtSODfoSJDeoes6vXs40dI0=
-			</data>
-		</dict>
-		<key>Modules/BluePosGoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mdmANY2fg273qeuq38OA4MB5oWD2FeKX0cqOcmFhXOc=
+			1I+LblBtbwwQWUs/Uol5PQzJd55r15Yo3HMCIITxFCA=
 			</data>
 		</dict>
 	</dict>

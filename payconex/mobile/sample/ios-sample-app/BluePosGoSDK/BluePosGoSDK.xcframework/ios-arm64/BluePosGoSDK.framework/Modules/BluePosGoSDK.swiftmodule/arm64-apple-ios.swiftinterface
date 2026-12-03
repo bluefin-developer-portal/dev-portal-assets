@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3.1 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
-// swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name BluePosGoSDK -package-name blueposgosdk
-// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.1
+// swift-compiler-version: Apple Swift version 6.3.2 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)
+// swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name BluePosGoSDK -package-name bluepos_go_sdk_ios
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.2
 import CryptoKit
 import Foundation
 import MobileCoreServices
@@ -43,6 +43,9 @@ import zlib
   @_Concurrency.MainActor final public var isSaveInProgress: Swift.Bool {
     get
   }
+  @_Concurrency.MainActor final public var isDeviceCommandInProgress: Swift.Bool {
+    get
+  }
   @_Concurrency.MainActor final public func startPayment(request: BluePosGoSDK.PaymentRequest, completion: @escaping (BluePosGoSDK.PaymentResult) -> Swift.Void)
   @_Concurrency.MainActor final public func startPayment(request: BluePosGoSDK.PaymentRequest, transport: BluePosGoSDK.PaymentLaunchTransport, completion: @escaping (BluePosGoSDK.PaymentResult) -> Swift.Void)
   @_Concurrency.MainActor final public func initialize(request: BluePosGoSDK.InitializationRequest, completion: @escaping (BluePosGoSDK.InitializationResult) -> Swift.Void)
@@ -53,6 +56,9 @@ import zlib
   @_Concurrency.MainActor final public func clearData(request: BluePosGoSDK.ClearDataRequest, completion: @escaping (BluePosGoSDK.ClearDataResult) -> Swift.Void)
   @_Concurrency.MainActor final public func reboot(request: BluePosGoSDK.RebootRequest, completion: @escaping (BluePosGoSDK.RebootResult) -> Swift.Void)
   @_Concurrency.MainActor final public func save(request: BluePosGoSDK.SaveRequest, completion: @escaping (BluePosGoSDK.SaveResult) -> Swift.Void)
+  @_Concurrency.MainActor final public func connectDevice(request: BluePosGoSDK.DeviceCommandRequest, completion: @escaping (BluePosGoSDK.DeviceCommandResult) -> Swift.Void)
+  @_Concurrency.MainActor final public func disconnectDevice(request: BluePosGoSDK.DeviceCommandRequest, completion: @escaping (BluePosGoSDK.DeviceCommandResult) -> Swift.Void)
+  @_Concurrency.MainActor final public func forgetDevice(request: BluePosGoSDK.DeviceCommandRequest, completion: @escaping (BluePosGoSDK.DeviceCommandResult) -> Swift.Void)
   @_Concurrency.MainActor final public func handleCallback(url: Foundation.URL) -> Swift.Bool
   @_Concurrency.MainActor final public func cancelPendingPayment()
   @_Concurrency.MainActor final public func cancelPendingInitialization()
@@ -63,6 +69,7 @@ import zlib
   @_Concurrency.MainActor final public func cancelPendingClearData()
   @_Concurrency.MainActor final public func cancelPendingReboot()
   @_Concurrency.MainActor final public func cancelPendingSave()
+  @_Concurrency.MainActor final public func cancelPendingDeviceCommand()
   @_Concurrency.MainActor final public func isPaymentCallback(_ url: Foundation.URL) -> Swift.Bool
   @_Concurrency.MainActor final public func isInitializationCallback(_ url: Foundation.URL) -> Swift.Bool
   @_Concurrency.MainActor final public func isTransactionListCallback(_ url: Foundation.URL) -> Swift.Bool
@@ -72,6 +79,7 @@ import zlib
   @_Concurrency.MainActor final public func isClearDataCallback(_ url: Foundation.URL) -> Swift.Bool
   @_Concurrency.MainActor final public func isRebootCallback(_ url: Foundation.URL) -> Swift.Bool
   @_Concurrency.MainActor final public func isSaveCallback(_ url: Foundation.URL) -> Swift.Bool
+  @_Concurrency.MainActor final public func isDeviceCommandCallback(_ url: Foundation.URL) -> Swift.Bool
   @_Concurrency.MainActor final public func paymentResult(from url: Foundation.URL) -> BluePosGoSDK.PaymentResult?
   @_Concurrency.MainActor final public func initializationResult(from url: Foundation.URL) -> BluePosGoSDK.InitializationResult?
   @_Concurrency.MainActor final public func transactionListResult(from url: Foundation.URL) -> BluePosGoSDK.TransactionListResult?
@@ -80,6 +88,7 @@ import zlib
   @_Concurrency.MainActor final public func captureResult(from url: Foundation.URL) -> BluePosGoSDK.CaptureResult?
   @_Concurrency.MainActor final public func clearDataResult(from url: Foundation.URL) -> BluePosGoSDK.ClearDataResult?
   @_Concurrency.MainActor final public func rebootResult(from url: Foundation.URL) -> BluePosGoSDK.RebootResult?
+  @_Concurrency.MainActor final public func deviceCommandResult(from url: Foundation.URL) -> BluePosGoSDK.DeviceCommandResult?
   @_Concurrency.MainActor final public func saveResult(from url: Foundation.URL) -> BluePosGoSDK.SaveResult?
   nonisolated public static func parsePaymentResult(from url: Foundation.URL, expectedRequestId: Swift.String? = nil, expectedCallbackURL: Foundation.URL? = nil) -> BluePosGoSDK.PaymentResult?
   nonisolated public static func parseInitializationResult(from url: Foundation.URL, expectedRequestId: Swift.String? = nil, expectedCallbackURL: Foundation.URL? = nil) -> BluePosGoSDK.InitializationResult?
@@ -89,6 +98,7 @@ import zlib
   nonisolated public static func parseCaptureResult(from url: Foundation.URL, expectedRequestId: Swift.String? = nil, expectedCallbackURL: Foundation.URL? = nil) -> BluePosGoSDK.CaptureResult?
   nonisolated public static func parseClearDataResult(from url: Foundation.URL, expectedRequestId: Swift.String? = nil, expectedCallbackURL: Foundation.URL? = nil) -> BluePosGoSDK.ClearDataResult?
   nonisolated public static func parseRebootResult(from url: Foundation.URL, expectedRequestId: Swift.String? = nil, expectedCallbackURL: Foundation.URL? = nil) -> BluePosGoSDK.RebootResult?
+  nonisolated public static func parseDeviceCommandResult(from url: Foundation.URL, command: BluePosGoSDK.DeviceCommand, expectedRequestId: Swift.String? = nil, expectedCallbackURL: Foundation.URL? = nil) -> BluePosGoSDK.DeviceCommandResult?
   nonisolated public static func parseSaveResult(from url: Foundation.URL, expectedRequestId: Swift.String? = nil, expectedCallbackURL: Foundation.URL? = nil) -> BluePosGoSDK.SaveResult?
   @available(*, deprecated, message: "Use startPayment(request:completion:) with PaymentRequest.")
   @_Concurrency.MainActor final public func sendRequest(requestId: Swift.String, amount: Swift.String, type: Swift.String, currency: Swift.String, returnUrl: Swift.String, customId: Swift.String, notes: Swift.String, completion: @escaping (BluePosGoSDK.PaymentResult) -> Swift.Void = { _ in })
@@ -257,6 +267,66 @@ public enum ClearDataResult : Swift.Equatable, Swift.Sendable {
     get
   }
   public static func == (a: BluePosGoSDK.ClearDataResult, b: BluePosGoSDK.ClearDataResult) -> Swift.Bool
+}
+public enum DeviceCommand : Swift.String, Swift.Equatable, Swift.Sendable, Swift.CaseIterable {
+  case connect
+  case disconnect
+  case forget
+  public var successStatus: Swift.String {
+    get
+  }
+  public init?(rawValue: Swift.String)
+  public typealias AllCases = [BluePosGoSDK.DeviceCommand]
+  public typealias RawValue = Swift.String
+  nonisolated public static var allCases: [BluePosGoSDK.DeviceCommand] {
+    get
+  }
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public enum DeviceCommandError : Swift.Error, Swift.Equatable, Swift.Sendable {
+  case invalidRequest(Swift.String)
+  case deviceCommandAppNotInstalled
+  case deviceCommandInProgress
+  case invalidCallback
+  case requestIdMismatch(expected: Swift.String, received: Swift.String?)
+  case commandMismatch(expected: BluePosGoSDK.DeviceCommand, received: Swift.String?)
+  case missingStatus
+  case deviceCommandFailed(code: Swift.String?, message: Swift.String?)
+  public static func == (a: BluePosGoSDK.DeviceCommandError, b: BluePosGoSDK.DeviceCommandError) -> Swift.Bool
+}
+extension BluePosGoSDK.DeviceCommandError : Foundation.LocalizedError {
+  public var errorDescription: Swift.String? {
+    get
+  }
+}
+public struct DeviceCommandRequest : Swift.Equatable, Swift.Sendable {
+  public let requestId: Swift.String
+  public let callbackURL: Foundation.URL
+  public init(requestId: Swift.String, callbackURL: Foundation.URL)
+  public static func == (a: BluePosGoSDK.DeviceCommandRequest, b: BluePosGoSDK.DeviceCommandRequest) -> Swift.Bool
+}
+public struct DeviceCommandResponse : Swift.Equatable, Swift.Sendable {
+  public let callbackURL: Foundation.URL
+  public let requestId: Swift.String?
+  public let command: BluePosGoSDK.DeviceCommand?
+  public let status: Swift.String?
+  public let deviceName: Swift.String?
+  public let serial: Swift.String?
+  public let errorCode: Swift.String?
+  public let errorMessage: Swift.String?
+  public init(callbackURL: Foundation.URL, requestId: Swift.String?, command: BluePosGoSDK.DeviceCommand?, status: Swift.String?, deviceName: Swift.String?, serial: Swift.String?, errorCode: Swift.String?, errorMessage: Swift.String?)
+  public static func == (a: BluePosGoSDK.DeviceCommandResponse, b: BluePosGoSDK.DeviceCommandResponse) -> Swift.Bool
+}
+public enum DeviceCommandResult : Swift.Equatable, Swift.Sendable {
+  case success(BluePosGoSDK.DeviceCommandResponse)
+  case cancelled(BluePosGoSDK.DeviceCommandResponse)
+  case failure(BluePosGoSDK.DeviceCommandError, response: BluePosGoSDK.DeviceCommandResponse?)
+  public var response: BluePosGoSDK.DeviceCommandResponse? {
+    get
+  }
+  public static func == (a: BluePosGoSDK.DeviceCommandResult, b: BluePosGoSDK.DeviceCommandResult) -> Swift.Bool
 }
 public enum FullRefundError : Swift.Error, Swift.Equatable, Swift.Sendable {
   case invalidRequest(Swift.String)
@@ -3183,6 +3253,8 @@ extension BluePosGoSDK.BluePosGoTransactionType : Swift.RawRepresentable {}
 extension BluePosGoSDK.BluePosLogLevel : Swift.Equatable {}
 extension BluePosGoSDK.BluePosLogLevel : Swift.Hashable {}
 extension BluePosGoSDK.BluePosLogLevel : Swift.RawRepresentable {}
+extension BluePosGoSDK.DeviceCommand : Swift.Hashable {}
+extension BluePosGoSDK.DeviceCommand : Swift.RawRepresentable {}
 extension BluePosGoSDK.PaymentTransactionType : Swift.Equatable {}
 extension BluePosGoSDK.PaymentTransactionType : Swift.Hashable {}
 extension BluePosGoSDK.PaymentTransactionType : Swift.RawRepresentable {}

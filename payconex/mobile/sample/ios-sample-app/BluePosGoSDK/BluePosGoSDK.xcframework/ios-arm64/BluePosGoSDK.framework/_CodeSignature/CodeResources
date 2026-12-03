@@ -6,31 +6,27 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		uu/frDKbq1ooHiCdm4X4I9kpux8=
+		FPAparX003l0EhyNdT9C982b9o4=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		7U7DvSwM6h2+Mtx8hUZzZG92OY8=
+		PltRv92xRj3jhOelUnzzFdqz87U=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.package.swiftinterface</key>
 		<data>
-		3LH8Bzt+bPcCMOubvuVsMxQ3B10=
+		991YX0JU2b9BndJIyrhSx29TbJI=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		3LH8Bzt+bPcCMOubvuVsMxQ3B10=
+		991YX0JU2b9BndJIyrhSx29TbJI=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		OKxqvIum45sli+H1UhSLMQld3qc=
+		esUBHJ/X0XmTp6hrfyUO0R9/NEI=
 		</data>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		3LH8Bzt+bPcCMOubvuVsMxQ3B10=
-		</data>
-		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<data>
-		0XjTH7DTYytQLfd1f5y9uBa3hMw=
+		991YX0JU2b9BndJIyrhSx29TbJI=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -39,42 +35,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jr6Ct8uvcPU560VSwPmnmXMbqHAGPq407iFqLqAicpQ=
+			soRKw39uMk6+WzGerDMf/U6j2PXuFz+0Jscw5MadtWc=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qgNnj5ES48/LgmrjGeMdq0uSILvixHRUspjYGJ1K1i0=
+			aYChFUMuCV7Z+H8NdgwS6R7+fcxCoaeAqZsWzffFGpo=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qgNnj5ES48/LgmrjGeMdq0uSILvixHRUspjYGJ1K1i0=
+			aYChFUMuCV7Z+H8NdgwS6R7+fcxCoaeAqZsWzffFGpo=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Taus9UG/ngGwnma6kqM+sNgKZ4jdYkvqu/MvfaBYUGI=
+			SnxMTukhdRWe8YpTMjlBRuWwuV9X65sLKmXbBzFCaTA=
 			</data>
 		</dict>
 		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qgNnj5ES48/LgmrjGeMdq0uSILvixHRUspjYGJ1K1i0=
-			</data>
-		</dict>
-		<key>Modules/BluePosGoSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			GViMGIJK2Y3SUcgFLGOcOT3B1xJnszT3dh+2LAr9xtc=
+			aYChFUMuCV7Z+H8NdgwS6R7+fcxCoaeAqZsWzffFGpo=
 			</data>
 		</dict>
 	</dict>
